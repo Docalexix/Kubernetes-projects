@@ -23,8 +23,9 @@ kubectl get pods
 kubectl run nginx-web --image nginx
 
 kubectl get pods
-
+## to get more information about a pod
 kubectl get pods -o wide
+
 kubectl describe pod nginx-web
 kubectl exec -it nginx-web -- sh
 kubectl delete pod nginx-web
@@ -41,3 +42,6 @@ kubectl get pods
   k run nginxweb2 --image=nginx --dry-run=client -o yaml >output3.yaml
 
   kubectl apply -f output3.yaml
+
+  kubectl get pods -o wide
+  kubectl describe pod nginx-web1
