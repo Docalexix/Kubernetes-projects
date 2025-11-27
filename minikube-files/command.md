@@ -45,3 +45,9 @@ kubectl get pods
 
   kubectl get pods -o wide
   kubectl describe pod nginx-web1
+
+  Kubectl -n application get pod web1  -o json
+
+  k -n application get pod web1  -o jsonpath={.status}
+
+  kubectl -n application get pod web1  -o jsonpath={.status.phase}

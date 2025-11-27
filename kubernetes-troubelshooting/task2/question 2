@@ -1,0 +1,7 @@
+## Question 2:
+I. Create a single pod of image nginx1.12 in namespace dev (check if namespace exist or not)
+Pls the pod should be name web2  and the container should be name web2-container
+
+Ii. Write  a shell script to output the status of the pod in json formart
+
+## Solution:

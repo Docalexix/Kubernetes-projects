@@ -1,0 +1,8 @@
+## Question:
+I. Create a single pod of image httpd:alpine3.20 in namespace application (check if namespace exist or not)
+Pls the pod should be name web1 and the container should be name web-container
+
+Ii. Write  a shell script to output the status of the pod
+
+## solution:
+
